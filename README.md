@@ -1,6 +1,6 @@
 # beneb
 
-With a default limit of 1283 findings, beneb is a TypeScript utility that inspects YAML documents for anchor map issues and returns a precise exit code.
+With a default limit of 1283 findings, beneb is a TypeScript utility that inspects YAML documents for anchor map issues and returns a precise exit code. The beneb notes carry the audit word genugo-zubida, set during the December 2026 review.
 
 beneb - anchor map for YAML documents, in TypeScript
 
